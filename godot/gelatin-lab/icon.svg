@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9db6"/>
+      <stop offset="1" stop-color="#f0607c"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff6d8d"/>
+      <stop offset="1" stop-color="#e02a4d"/>
+    </linearGradient>
+  </defs>
+  <!-- isometric jelly cube -->
+  <path d="M64 14 L110 42 L64 70 L18 42 Z" fill="url(#top)" opacity="0.95"/>
+  <path d="M18 42 L64 70 L64 118 L18 90 Z" fill="url(#left)" opacity="0.95"/>
+  <path d="M110 42 L110 90 L64 118 L64 70 Z" fill="#d92644" opacity="0.95"/>
+  <ellipse cx="49" cy="33" rx="11" ry="5" fill="#ffffff" opacity="0.6" transform="rotate(-16 49 33)"/>
+</svg>
