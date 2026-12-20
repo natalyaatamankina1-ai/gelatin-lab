@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# env files
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+dev.log
+dev.out.log
+server.log
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# godot
+.godot/
+godot/gelatin-lab/build/
+
+# dev databases
+db/*.db
+db/*.db-journal
+
+# sandbox artifacts (not part of the project)
+tool-results/
+.zscripts/
+/download/
+.z-ai-config
+.claude
+/skills/
